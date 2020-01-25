@@ -1,8 +1,9 @@
-Welcome to the *TFS* virtual-disk-file-system. This is a virtualized file system aimed at micro mobile devices.  
+Welcome to the *TFS* virtual-disk-file-system wiki. This is a virtualized file system aimed at micro mobile devices.  
 
+<br/>
 
 ## Main Sections
 
 
-### [Detailed Package Documentation](/packages)
-### [Execution demo](/demo)
+### [Detailed Package Documentation](packages)
+### [Execution demo](demo)
