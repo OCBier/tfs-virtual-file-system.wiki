@@ -8,7 +8,11 @@
 
  **[2. tfs.structures](#structures)** 
 
- **[3. tfs.exceptions](#exceptions)** 
+ **[3. tfs.exceptions](#exceptions)**
+ 
+ **[4. tfs.testing](#testing)** 
+
+
 
 *********************************************************************************************************************
 
@@ -213,3 +217,34 @@ classes can be added later.
 ### `tfs.exceptions.DirModException`
 Class for representing exception which occurs when attempt is made
 to modify a directory in an invalid way.
+
+<br/>
+<br/>
+
+## 4. tfs.testing package <a id="testing"></a>
+Contains driver classes to test the various entity and controller classes.
+*****************************************************
+
+### `tfs.testing.Driver_Directory`
+Driver program to test the various methods provided by the tfs.structures.Directory class. 
+
+<br/>
+
+### `tfs.testing.Driver_FCB`
+Driver program to test the tfs.structures.FCB class to make sure all methods work correctly.
+
+<br/>
+
+### `tfs.testing.Driver_FDT`
+Driver program which tests the methods of the tfs.structures.FDT class. An FDT is created and populated with several FCB's and corresponding current offsets within each. The various methods
+of the FDT class are then called.
+
+<br/>
+
+### `tfs.testing.Driver_TFSDiskInputOutput`
+Basic test to make sure the TFSDiskInputOutput class correctly does its job of providing an
+API for creating a file to emulate the disk and to enable writing and reading to this "disk.
+
+
+
+
