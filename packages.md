@@ -4,24 +4,24 @@
  
  Consult source comments for each module for more details.
 
- **1. tfs package**
+ **[1. tfs package](#tfs)**
 
- **2. tfs.structures** 
+ **[2. tfs.structures](#structures)** 
 
- **3. tfs.exceptions** 
+ **[3. tfs.exceptions](#exceptions)** 
 
 *********************************************************************************************************************
 
 <br/>
 <br/>
 
-## 1.  tfs package
+## 1.  tfs package <a id="tfs"></a>
      
 **Contains the main modules of the different layers that make up the TFS File System.**
 	
 **********************************************************************************************
 	
-### `tfs.TFSShell`
+### `tfs.TFSShell` 
 
 This class makes all the functionality provided by TFSFileSystem API available as shell
 commands. This allows a basic TFS file system to be created, modified and accessed.
@@ -105,7 +105,7 @@ to disk, as well as a method for returning the size of the emulated disk.
 <br/>	
 <br/>	
 
-## 2. tfs.structures package     
+## 2. tfs.structures package <a id="structures"></a>     
 
 Provides support for the main tfs through several different file system structures.
 **********************************************************************************************
@@ -204,7 +204,7 @@ keep track of opening and closing operations for files in the system.
 <br/>
 <br/>
 
-## 3. tfs.exceptions package
+## 3. tfs.exceptions package <a id="exceptions"></a>
 Represents different exceptions which may occur in the tfs. The
 inheritance approach used here is extensible, so additional exception
 classes can be added later.
