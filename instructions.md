@@ -1,13 +1,20 @@
 ## Execution Instructions
+The steps for executing the TFS Shell are as follows:
+1. Open cmd, Bash, or whichever command processor you prefer.
+2. Navigate to the `bin` directory.
+3. Run `java tfs.TFSShell`.
 
+At this point, you can choose from the commands below. Initially, you should execute `mkfs` to create a new file system and then `mount` in order to mount the file system. Then, execute any desired commands to create files or directories. 
 
 ## Shell Commands
+
+**`help`**: Display a description of all available commands
 
 ### File system operations
 
 **`exit`**: Shutdown file system and close the TFS shell.
 
-**`mkfs`**: Make a file system – Make new partition control block (PCB) and File-access table (FAT) in the file system.
+**`mkfs`**: Make a file system – Make new partition control block (PCB) and File-access table (FAT) in the file system. Any existing file system will be destroyed. 
 
 **`mount`**: Mount a file system – Copy PCB and FAT in the file system into the main memory.
 
