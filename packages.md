@@ -2,7 +2,7 @@
 
  Detailed package info about the TFS virtual disk file system. 
  
- Consult source comments for each module for more details.
+ This gives a good overview about what each package and class does. Consult source comments in each class for more details.
 
  **[1. tfs package](#tfs)**
 
