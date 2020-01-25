@@ -31,11 +31,10 @@
 
 **`rm "file_path"`**: Remove a file if such a file exists at the specified path.
 
-**print file position number
-- Print number characters from the position in the file file
-$ append file number
-- Append any number characters at the end of the file if it exits
-$ cp source_file destination_directory
-- Copy a file into a directory if they exit and source_file does not exist under destination_directory
-$ rename source_file destination_file
-- Rename a file if source_file exists and destination_file does not exit
+**`print "file_path" "position" "number"`**: Print `number` characters from `position` in the file at path `file_path`.
+
+**`append "file_path"`** Enter input mode to append any number characters at the end of the file if such a file exists at `file_path`.
+
+**`cp "source_file_path" "destination_directory"`**: Copy a file into `destination_direction` if it exists and the file at `source_file_path` does not exist under `destination_directory`.
+
+**`rename "source_file_path" "destination_file_path"`**: Rename a file if `source_file_path` exists and `destination_file_path` does not exist.
