@@ -7,3 +7,4 @@ Welcome to the *TFS* virtual-disk-file-system wiki. This is a virtualized file s
 
 ### [Package Documentation](packages)
 ### [Execution Instructions](instructions)
+### [Environment](environment)
